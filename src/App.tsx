@@ -18,7 +18,7 @@ function App() {
   const [orientation, setOrientation] = useState<Orientation>('portrait')
   const [mode, setMode] = useState<SizingMode>({ kind: 'sheetsWide', cols: 3 })
   const [overlapMm, setOverlapMm] = useState(5)
-  const [safeMarginMm, setSafeMarginMm] = useState(3)
+  const [safeMarginMm, setSafeMarginMm] = useState(5)
   const [generating, setGenerating] = useState(false)
   const [showSettings, setShowSettings] = useState(false)
 
